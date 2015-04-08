@@ -1,7 +1,4 @@
 
-## Plainion.Core
+# Documentation
 
-- [Plainion.Composition]
-- [Plainion.Progress]
-- [Plainion.Tasks]
-- Contract: 
+- [Plainion.Core]
