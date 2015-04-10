@@ -21,3 +21,17 @@ extensions to the TPL
 
 - Tasks.StartSTATask: starts an STA thread with the given main loop body and returns it as TPL task
 
+
+## Other
+
+- RecursiveValidator (DataAnnotations)
+- Wildcard
+- simple Logging framework
+- FileSystem access with interfaces and InMemory realization
+- ValidatingXamlReader
+- Enumerable and List extensions
+- Collection interfaces
+- Number extensions
+- Objects.Clone
+- StringExtensions
+- TypeConverter 
