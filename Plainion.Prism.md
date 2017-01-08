@@ -1,7 +1,1 @@
-- ValidatableBindableBase
-- InteractionRequest extensions
-    - ExitWithoutSaveNotification
-    - PopupViewAction
-    - PopupFileDialogAction
-    - PopupPrintDialogAction
-- PopupWindowActionRegionAdapter
+delete
