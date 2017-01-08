@@ -1,3 +1,1 @@
-- Xaml based scripting
-- binding of Xaml properties to C# script properties
-- binding of command line arguments to C# script properties
+delete
