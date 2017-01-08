@@ -1,2 +1,1 @@
-- Prism InteractionRequest based templates for FileOpen/Save dialogs (view, viewmodel)
-- Prism BootstrapperBase
+delete
